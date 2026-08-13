@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghosts — a haunted radio for iPhone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --base: #17181D;
+    --panel: #1F2128;
+    --hairline: rgba(230, 232, 238, 0.14);
+    --ink: #E6E8EE;
+    --body: #B9BECD;
+    --muted: #8A8F9E;
+    --live: #4FD6E0;
+    --on-live: #0E1418;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--base);
+    color: var(--body);
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { text-align: center; padding: 48px 24px; max-width: 560px; }
+  .eyebrow {
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--live);
+  }
+  h1 {
+    font-weight: 700;
+    font-size: clamp(48px, 12vw, 76px);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 14px 0 10px;
+    text-shadow: 0 0 42px rgba(79, 214, 224, 0.30);
+  }
+  .tagline { font-size: 19px; line-height: 1.6; margin-bottom: 40px; }
+  .buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    font-family: "Space Mono", monospace;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    border: 1px solid var(--hairline);
+    color: var(--body);
+    background: var(--panel);
+  }
+  .btn.primary {
+    background: var(--live);
+    border-color: transparent;
+    color: var(--on-live);
+    box-shadow: 0 0 28px rgba(79, 214, 224, 0.30);
+  }
+  .btn:hover { border-color: var(--live); color: var(--ink); }
+  .btn.primary:hover { color: var(--on-live); filter: brightness(1.08); }
+  footer {
+    margin-top: 52px;
+    font-family: "Space Mono", monospace;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">For iPhone · iOS 17+</p>
+  <h1>Ghosts</h1>
+  <p class="tagline">A haunted radio. Tune live stations from around the world, catch seconds of what you hear, and mix the loops into something that never existed until you made it.</p>
+  <div class="buttons">
+    <a class="btn primary" href="support.html">Support</a>
+    <a class="btn" href="privacy-policy.html">Privacy Policy</a>
+  </div>
+  <footer>colton@projectsonorous.com</footer>
+</main>
+</body>
+</html>

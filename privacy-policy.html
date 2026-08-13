@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghosts — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --base: #17181D;
+    --panel: #1F2128;
+    --well: #101216;
+    --hairline: rgba(230, 232, 238, 0.14);
+    --ink: #E6E8EE;
+    --body: #B9BECD;
+    --muted: #8A8F9E;
+    --faint: #5E6373;
+    --live: #4FD6E0;
+    --solo: #E8B84B;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--base);
+    color: var(--body);
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 660px; margin: 0 auto; padding: 64px 24px 96px; }
+  .eyebrow {
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--live);
+  }
+  h1 {
+    font-weight: 700;
+    font-size: clamp(34px, 7vw, 48px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 10px 0 6px;
+  }
+  .updated {
+    font-family: "Space Mono", monospace;
+    font-size: 12px;
+    color: var(--faint);
+    margin-bottom: 36px;
+  }
+  .lede {
+    font-size: 19px;
+    color: var(--ink);
+    margin-bottom: 32px;
+  }
+  .lede strong { color: var(--live); font-weight: 500; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    padding: 24px 26px;
+    margin: 0 0 44px;
+  }
+  .card ul { list-style: none; }
+  .card li {
+    padding: 7px 0 7px 22px;
+    position: relative;
+  }
+  .card li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 16px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--live);
+  }
+  h2 {
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 40px 0 10px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+  }
+  p { margin-bottom: 14px; }
+  code {
+    font-family: "Space Mono", monospace;
+    font-size: 0.86em;
+    background: var(--well);
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    padding: 1px 6px;
+    color: var(--body);
+  }
+  a { color: var(--live); text-decoration: none; border-bottom: 1px solid rgba(79, 214, 224, 0.35); }
+  a:hover { border-bottom-color: var(--live); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    font-family: "Space Mono", monospace;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (max-width: 480px) {
+    main { padding: 44px 18px 72px; }
+    .card { padding: 20px 18px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Ghosts · Privacy Policy</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: August 13, 2026</p>
+
+  <p class="lede">Ghosts does not collect, store, or transmit <strong>any personal data</strong>. There are no accounts, no analytics, no ads, no tracking, and no third-party SDKs. Everything you make in Ghosts stays on your device.</p>
+
+  <div class="card">
+    <ul>
+      <li><strong style="color:var(--ink)">No data collected.</strong> The app has no analytics or telemetry of any kind.</li>
+      <li><strong style="color:var(--ink)">No account.</strong> Nothing to sign up for, nothing to log in to.</li>
+      <li><strong style="color:var(--ink)">No microphone.</strong> Ghosts never requests or uses microphone access — recordings are made from the app's own audio output.</li>
+      <li><strong style="color:var(--ink)">Everything is local.</strong> Ghosts, sessions, and recorded takes live only in the app's storage on your device.</li>
+      <li><strong style="color:var(--ink)">No tracking.</strong> The app's privacy manifest declares <code>NSPrivacyTracking = false</code> with no tracking domains.</li>
+    </ul>
+  </div>
+
+  <h2>What the app connects to</h2>
+  <p>Ghosts is an internet-radio instrument, so it does talk to the network — but only to play radio, never to say anything about you:</p>
+  <p><strong style="color:var(--ink)">The station directory.</strong> Station lists and search results come from the community-run <a href="https://www.radio-browser.info">radio-browser.info</a> directory over HTTPS. Requests identify the app (a standard user-agent string) but carry no personal information, identifiers, or usage history.</p>
+  <p><strong style="color:var(--ink)">The stations themselves.</strong> When you tune a station, your device connects directly to that broadcaster's stream. Stations are third-party servers; some older ones only support plain HTTP. Ghosts sends them nothing beyond the standard connection required to receive audio. What a station's operator can see is the same as for any internet radio player: an anonymous connection from your IP address.</p>
+
+  <h2>What stays on your device</h2>
+  <p>Ghosts you catch, sessions you save, and takes you record are written to the app's private storage on your iPhone. They are never uploaded anywhere by the app. You can delete takes and sessions inside the app at any time; deleting the app removes everything.</p>
+  <p>If you use iCloud device backups, the app's files may be included in your own encrypted backup, under your control like any other app's data.</p>
+
+  <h2>Required-reason API disclosure</h2>
+  <p>Apple asks apps to declare certain system APIs. Ghosts uses two, both confined to the device: <strong style="color:var(--ink)">file timestamps</strong> (reason <code>C617.1</code> — reading creation dates of the app's own recording files to sort your takes) and <strong style="color:var(--ink)">available disk space</strong> (reason <code>E174.1</code> — checked before a recording starts so a take is never begun that can't finish). Neither value leaves the device.</p>
+
+  <h2>Children</h2>
+  <p>Ghosts collects no data from anyone, including children. Note that radio stations are live third-party broadcasts and are not curated by us.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy ever changes, the new version will be posted at this address with an updated date. Since the app collects nothing, changes are unlikely.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Write to <a href="mailto:colton@projectsonorous.com">colton@projectsonorous.com</a>.</p>
+
+  <footer>Ghosts · <a href="support.html">Support</a> · <a href="index.html">Home</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghosts — Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --base: #17181D;
+    --panel: #1F2128;
+    --well: #101216;
+    --hairline: rgba(230, 232, 238, 0.14);
+    --ink: #E6E8EE;
+    --body: #B9BECD;
+    --muted: #8A8F9E;
+    --faint: #5E6373;
+    --live: #4FD6E0;
+    --solo: #E8B84B;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--base);
+    color: var(--body);
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 660px; margin: 0 auto; padding: 64px 24px 96px; }
+  .eyebrow {
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--live);
+  }
+  h1 {
+    font-weight: 700;
+    font-size: clamp(34px, 7vw, 48px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 10px 0 6px;
+  }
+  .tagline { font-size: 19px; color: var(--ink); margin-bottom: 36px; }
+  .tagline em { color: var(--live); font-style: normal; }
+  h2 {
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 40px 0 12px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    padding: 22px 26px;
+    margin-bottom: 8px;
+  }
+  ol.steps { list-style: none; counter-reset: step; }
+  ol.steps li {
+    counter-increment: step;
+    padding: 10px 0 10px 44px;
+    position: relative;
+  }
+  ol.steps li + li { border-top: 1px solid var(--hairline); }
+  ol.steps li::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    left: 0; top: 12px;
+    font-family: "Space Mono", monospace;
+    font-size: 13px;
+    color: var(--live);
+  }
+  ol.steps strong { color: var(--ink); font-weight: 500; }
+  .faq dt {
+    color: var(--ink);
+    font-weight: 500;
+    padding: 12px 0 2px;
+  }
+  .faq dt:not(:first-child) { border-top: 1px solid var(--hairline); margin-top: 10px; }
+  .faq dd { padding-bottom: 10px; }
+  p { margin-bottom: 14px; }
+  code {
+    font-family: "Space Mono", monospace;
+    font-size: 0.86em;
+    background: var(--well);
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    padding: 1px 6px;
+  }
+  a { color: var(--live); text-decoration: none; border-bottom: 1px solid rgba(79, 214, 224, 0.35); }
+  a:hover { border-bottom-color: var(--live); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    font-family: "Space Mono", monospace;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (max-width: 480px) {
+    main { padding: 44px 18px 72px; }
+    .card { padding: 18px 16px; }
+    ol.steps li { padding-left: 36px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Ghosts · Support</p>
+  <h1>Support</h1>
+  <p class="tagline">Ghosts is a haunted radio: tune real stations from around the world, <em>catch</em> a few seconds of what you hear, and mix the loops into something new.</p>
+
+  <h2>Getting started</h2>
+  <div class="card">
+    <ol class="steps">
+      <li><strong>Tune the dial.</strong> On the CATCH tab, press play. The radio tunes a live station from the community dial — step with ◀ ▶, jump anywhere with RND, or search thousands of stations under DIRECTORY.</li>
+      <li><strong>Watch the ring fill.</strong> The signal plate is always listening to the last few seconds of the broadcast. When something good happens, it's already in the ring.</li>
+      <li><strong>Catch a ghost.</strong> Press CATCH LAST 6S — or drag the frame to grab a precise slice. Your ghost starts looping immediately, layered under the radio.</li>
+      <li><strong>Mix.</strong> The MIX tab is your console: up to 24 ghost strips with faders, mute and solo. Tap a strip to open the editor — pitch, damage, space, trim the loop, reverse it.</li>
+      <li><strong>Record and share.</strong> Arm REC on the master strip to bounce your mix to an audio file. Finished takes live under TAKES — play, share, or delete them there. Save whole rosters as sessions and come back later.</li>
+    </ol>
+  </div>
+
+  <h2>FAQ</h2>
+  <div class="card faq">
+    <dl>
+      <dt>Audio keeps playing when I leave the app. Is that intentional?</dt>
+      <dd>Yes — Ghosts is an instrument and a radio, so playback continues in the background like any music app, with lock-screen controls. Pause from the lock screen or the master strip and the app goes fully silent and releases its audio session.</dd>
+      <dt>A station won't play or cut out.</dt>
+      <dd>Stations are independent third-party broadcasters and sometimes go offline. Ghosts detects dead streams and skips ahead automatically; you can also step or RND to a new frequency. Your ghosts keep looping regardless — the radio is raw material, not the instrument.</dd>
+      <dt>Why did my app open silent after relaunch?</dt>
+      <dd>By design: a restored roster comes back paused so the app never starts audio on its own. Press play on the master strip when you're ready.</dd>
+      <dt>How do I manage storage?</dt>
+      <dd>Everything is visible in-app: TAKES lists each recording with its size and a running total — swipe through, play, share, and delete freely. Sessions can be deleted from the SESSIONS sheet. Deleting the app removes everything.</dd>
+      <dt>Does Ghosts use my microphone?</dt>
+      <dd>Never. Recording taps the app's own output — the mix you hear — so no microphone permission is ever requested.</dd>
+      <dt>Is anything synced or uploaded?</dt>
+      <dd>No. There's no account and no cloud. Ghosts, sessions, and takes exist only on your device. See the <a href="privacy-policy.html">privacy policy</a>.</dd>
+      <dt>What do I need to run it?</dt>
+      <dd>An iPhone on iOS 17 or later, and a network connection for the radio itself. Caught ghosts keep playing without a connection.</dd>
+    </dl>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Stuck, found a bug, or caught something wonderful? Write to <a href="mailto:colton@projectsonorous.com">colton@projectsonorous.com</a> — include your iOS version and what you were doing when the problem appeared, and we'll get back to you.</p>
+
+  <footer>Ghosts · <a href="privacy-policy.html">Privacy Policy</a> · <a href="index.html">Home</a></footer>
+</main>
+</body>
+</html>
